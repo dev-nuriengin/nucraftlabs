@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nûcraft Labs</title>
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Nûcraft Labs builds real apps with AI. First app: Adar Schule, a platform to learn Kurdish.">
+<meta name="theme-color" content="#ff5b1f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://www.nucraftlabs.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Nûcraft Labs">
+<meta property="og:description" content="Real apps. Built with AI. Shipped.">
+<meta property="og:url" content="https://www.nucraftlabs.com/">
+<meta property="og:type" content="website">
+<script>try{var s=localStorage.getItem('theme');if(s==='light'||s==='dark')document.documentElement.dataset.theme=s}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,800;62..125,900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ff5b1f;--ink:#0b0b0b;--soft:rgba(11,11,11,.72)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b0b0b;--ink:#ff5b1f;--soft:rgba(255,91,31,.75)}}
+:root[data-theme=dark]{--bg:#0b0b0b;--ink:#ff5b1f;--soft:rgba(255,91,31,.75)}
+*{box-sizing:border-box}
+html{overflow-x:hidden;overflow-x:clip}
+/* Mobile first: these are the phone styles (375px). Wider screens only add below. */
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Archivo,system-ui,sans-serif}
+a{color:inherit}
+.page{max-width:1100px;margin:0 auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+button{font:inherit;color:inherit;background:none;border:2px solid currentColor;padding:8px 12px;cursor:pointer;min-height:44px}
+.mark{padding:0 16px;margin:20px 0 0;font-weight:900;text-transform:uppercase;line-height:.85;letter-spacing:-.03em;font-size:13vw;white-space:nowrap}
+.claim{padding:0 16px;margin:20px 0 0;font-weight:800;font-stretch:80%;font-size:30px;line-height:1;text-transform:uppercase}
+.body{padding:0 16px;margin:14px 0 0;color:var(--soft)}
+.label{padding:0 16px 10px;margin:40px 0 0;font-weight:900;font-size:26px;line-height:1;letter-spacing:-.01em;text-transform:uppercase;color:var(--ink)}
+.grid{display:grid;border-top:2px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;padding:16px;min-height:56px;border-bottom:2px solid var(--ink);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.row small{font-weight:400;font-size:14px;text-transform:none;color:var(--soft);min-width:0;overflow-wrap:anywhere}
+.row .desc{flex-basis:100%;font-weight:400;font-size:15px;text-transform:none;color:var(--soft)}
+@media (hover:hover){.row:hover{background:var(--ink);color:var(--bg)}.row:hover small,.row:hover .desc{color:var(--bg)}}
+footer{margin-top:auto;padding:32px 16px 20px;font-size:13px;color:var(--soft)}
+
+/* Tablet and up: more room, bigger type. */
+@media (min-width:768px){
+  .bar,.mark,.claim,.body,.label,footer{padding-left:40px;padding-right:40px}
+  .bar{padding-top:20px;padding-bottom:20px}
+  .mark{font-size:min(13vw,160px);margin-top:32px}
+  .claim{font-size:52px;max-width:14em}
+  .body{font-size:18px;max-width:32em}
+  .label{margin-top:64px;font-size:40px}
+  .row{padding:18px 40px;font-size:16px}
+  .row .desc{flex-basis:auto;max-width:34em;font-size:16px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="bar"><span>Software studio</span><button id="t" type="button">Dark/Light</button></div>
+  <h1 class="mark">Nûcraft<br>Labs</h1>
+  <p class="claim">Real apps. Built with AI. Shipped.</p>
+  <p class="body">Twelve years of engineering plus AI in every step. From idea to paying users, end to end.</p>
+  <h2 class="label">Apps by Nûcraft Labs</h2>
+  <div class="grid">
+    <a class="row" href="https://adarschule.com">Adar Schule <small>Live ↗</small><span class="desc">Our first app: a platform to learn Kurdish (Kurmanji) with courses, a free level test and a dictionary. Designed, built and run by Nûcraft Labs.</span></a>
+  </div>
+  <h2 class="label">Contact</h2>
+  <div class="grid">
+    <a class="row" href="mailto:dev.nuriengin@gmail.com">Get in touch <small>dev.nuriengin@gmail.com</small></a>
+    <a class="row" href="https://www.linkedin.com/in/nuriengin/">LinkedIn <small>/in/nuriengin ↗</small></a>
+  </div>
+  <footer>© 2026 Nûcraft Labs</footer>
+</div>
+<script>
+// Shrink the wordmark until its widest line fits the screen (no sideways scroll on any device).
+(function(){var m=document.querySelector('.mark');function fit(){m.style.fontSize='';var size=parseFloat(getComputedStyle(m).fontSize),i=0;while(m.scrollWidth>m.clientWidth&&i++<80){size*=0.96;m.style.fontSize=size+'px'}}fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit)})();
+</script>
+<script>document.getElementById('t').onclick=function(){var r=document.documentElement,d=r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}}</script>
+</body>
+</html>
