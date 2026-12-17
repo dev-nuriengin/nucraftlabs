@@ -4,10 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nûcraft Labs</title>
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta name="description" content="Nûcraft Labs builds real apps with AI. First app: Adar Schule, a platform to learn Kurdish.">
-<meta name="theme-color" content="#ff5b1f" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ff5b1f">
 <link rel="canonical" href="https://www.nucraftlabs.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Nûcraft Labs">
@@ -19,8 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,800;62..125,900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#ff5b1f;--ink:#0b0b0b;--soft:rgba(11,11,11,.72)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b0b0b;--ink:#ff5b1f;--soft:rgba(255,91,31,.75)}}
-:root[data-theme=dark]{--bg:#0b0b0b;--ink:#ff5b1f;--soft:rgba(255,91,31,.75)}
+:root[data-theme=dark]{--bg:#0b0b0b;--ink:#ff5b1f;--soft:rgba(255,91,31,.75);color-scheme:dark}
 *{box-sizing:border-box}
 html{overflow-x:hidden;overflow-x:clip}
 /* Mobile first: these are the phone styles (375px). Wider screens only add below. */
@@ -61,12 +59,12 @@ footer{margin-top:auto;padding:32px 16px 20px;font-size:13px;color:var(--soft)}
   <p class="body">Twelve years of engineering plus AI in every step. From idea to paying users, end to end.</p>
   <h2 class="label">Apps by Nûcraft Labs</h2>
   <div class="grid">
-    <a class="row" href="https://adarschule.com">Adar Schule <small>Live ↗</small><span class="desc">Our first app: a platform to learn Kurdish (Kurmanji) with courses, a free level test and a dictionary. Designed, built and run by Nûcraft Labs.</span></a>
+    <a class="row" href="https://adarschule.com" target="_blank" rel="noopener">Adar Schule <small>Live ↗</small><span class="desc">Our first app: a platform to learn Kurdish (Kurmanji) with courses, a free level test and a dictionary. Designed, built and run by Nûcraft Labs.</span></a>
   </div>
   <h2 class="label">Contact</h2>
   <div class="grid">
     <a class="row" href="mailto:dev.nuriengin@gmail.com">Get in touch <small>dev.nuriengin@gmail.com</small></a>
-    <a class="row" href="https://www.linkedin.com/in/nuriengin/">LinkedIn <small>/in/nuriengin ↗</small></a>
+    <a class="row" href="https://www.linkedin.com/in/nuriengin/" target="_blank" rel="noopener">LinkedIn <small>/in/nuriengin ↗</small></a>
   </div>
   <footer>© 2026 Nûcraft Labs</footer>
 </div>
@@ -74,6 +72,6 @@ footer{margin-top:auto;padding:32px 16px 20px;font-size:13px;color:var(--soft)}
 // Shrink the wordmark until its widest line fits the screen (no sideways scroll on any device).
 (function(){var m=document.querySelector('.mark');function fit(){m.style.fontSize='';var size=parseFloat(getComputedStyle(m).fontSize),i=0;while(m.scrollWidth>m.clientWidth&&i++<80){size*=0.96;m.style.fontSize=size+'px'}}fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit)})();
 </script>
-<script>document.getElementById('t').onclick=function(){var r=document.documentElement,d=r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=d==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}}</script>
+<script>document.getElementById('t').onclick=function(){var r=document.documentElement,d=r.dataset.theme||'light',n=d==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}}</script>
 </body>
 </html>
